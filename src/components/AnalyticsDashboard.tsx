@@ -29,8 +29,6 @@ export const AnalyticsDashboard = ({
     [brand, widgets],
   );
 
-  console.log(resolvedWidgets);
-
   return (
     <main className={`dashboard ${brand.theme.className}`}>
       <header className="dashboard-header">
